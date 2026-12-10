@@ -1,0 +1,23 @@
+# Signboard
+
+> Signboard is a free website builder for small local businesses. You fill in one form and get a fast one-page website with opening hours and a live "Open now" badge, prices, a map, and call, WhatsApp and directions buttons. It works in English and Bangla, needs no sign-up, and the result downloads as a single HTML file the business owns.
+
+Made by Rakib Ul Hasan Rabin (https://ruhrbin.site). Free to use at https://signboard.ruhrbin.site/
+
+## Key facts
+
+- Price: free to build, preview and download. No account needed.
+- Who it's for: restaurants and cafés, salons and barbers, clinics and dentists, plumbers and electricians, shops, tutors and coaching centres, photographers, gyms, and other local businesses.
+- What a generated site includes: business name and headline, about text, up to 12 services or menu items with prices, three reasons to choose the business, customer reviews, FAQ, opening hours with an "Open now" badge, phone, WhatsApp, email, address, an embedded Google Map, Facebook and Instagram links, and a call/WhatsApp/directions bar on phones.
+- SEO in generated sites: page title, meta description, Open Graph tags, and schema.org LocalBusiness structured data (hours, address, phone, services).
+- Styles: Fresh, Bold, Warm, Elegant and Night, in any colour, with an optional logo and photo.
+- Languages: English and Bangla (বাংলা).
+- Output: one self-contained index.html file with photos embedded. It can be hosted anywhere, for example Netlify Drop, Cloudflare Pages or GitHub Pages.
+- Preview links: the whole site is compressed into the part of the link after "#", so nothing is uploaded or stored on a server. Photos are not included in links.
+- Privacy: no accounts and no database. Drafts are kept in the visitor's own browser.
+- Paid help (optional): the author can put a site online on the owner's own domain and keep it updated. See the "Put it online" section on the home page.
+
+## Pages
+
+- [Builder and overview](https://signboard.ruhrbin.site/): the website builder, features, freelancer guide, packages and FAQ
+- [Privacy](https://signboard.ruhrbin.site/privacy.html): how drafts, preview links and the contact form handle data

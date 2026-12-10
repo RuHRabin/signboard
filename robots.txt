@@ -1,0 +1,6 @@
+# preview pages are people's drafts, keep them out
+User-agent: *
+Allow: /
+Disallow: /view.html
+
+Sitemap: https://signboard.ruhrbin.site/sitemap.xml
